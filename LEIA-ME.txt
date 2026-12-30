@@ -1,0 +1,42 @@
+POE 2 AUTO FLASK — PACOTE PARA GERAR O EXECUTÁVEL WINDOWS
+
+Objetivo
+Este pacote prepara a versão 2.0 para ser compilada como um único arquivo
+PoE2_AutoFlask.exe. Depois de compilado, o computador que vai executar o
+programa não precisa ter Python instalado.
+
+IMPORTANTE
+Este ambiente de criação não é Windows, portanto não consigo gerar e testar
+um .exe Windows nativo diretamente aqui. O workflow incluído compila o .exe
+em um ambiente Windows do GitHub Actions. Também existe um método local
+(build_windows.bat), mas esse método exige Python no computador usado para
+compilar — não no computador que apenas vai executar o .exe.
+
+MÉTODO RECOMENDADO — COMPILAR NO GITHUB
+1. Entre em https://github.com e crie uma conta ou faça login.
+2. Crie um repositório novo, por exemplo: poe2-autoflask.
+3. Envie para esse repositório todos os arquivos e pastas deste pacote,
+   incluindo a pasta oculta .github.
+4. Abra a aba "Actions".
+5. Se aparecer uma confirmação para permitir workflows, autorize.
+6. Aguarde o workflow "Build Windows EXE" terminar com sucesso.
+7. Abra a execução concluída e, na seção "Artifacts", baixe
+   "PoE2_AutoFlask-Windows".
+8. Extraia o ZIP baixado. Dentro estará PoE2_AutoFlask.exe.
+9. Coloque o EXE em uma pasta normal e execute com dois cliques.
+
+CONFIGURAÇÕES
+O programa salva poe2_autoflask_config.json na mesma pasta do EXE.
+Mantenha esse JSON junto do EXE para preservar regiões e opções.
+
+MÉTODO ALTERNATIVO — COMPILAR LOCALMENTE
+Em um computador Windows com Python 3.10+ instalado, dê dois cliques em
+build_windows.bat. O resultado será criado em dist\PoE2_AutoFlask.exe.
+
+OBSERVAÇÕES
+- O EXE ainda não foi compilado nem testado em Windows neste pacote.
+- O primeiro início pode demorar um pouco por causa do empacotamento.
+- O Windows Defender pode exibir um aviso para executável não assinado.
+- A leitura de vida/mana é uma estimativa por pixels e pode variar com efeitos.
+- A automação de teclas pode contrariar as regras do jogo e gerar sanções.
+  Verifique as regras vigentes e use por sua conta e risco.
